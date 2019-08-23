@@ -10,11 +10,14 @@ Open Standards For Threat Information Sharing
 * https://elasticintel.readthedocs.io/en/latest/README/ cloud-first intel processing platform (ELK-based)
 * https://osintframework.com/
 
-## Honeypots
+# Honeypots
+## Tools
 * https://github.com/threatstream/mhn modular honeypot network
 * https://www.cowrie.org/ Cowrie SSH/Telnet Honeypot
 * https://github.com/dtag-dev-sec/tpotce all-in-one honey net manager w/ dashboards
 * https://github.com/sjhilt/GasPot GasPot is a honeypot that has been designed to simulate a Veeder Root Gaurdian AST (these Tank Gauges are common in the oil and gas industry for Gas Station tanks to help with Inventory of fuels)
+## Learn
+* (https://www.youtube.com/watch?v=g1WXml_6NOE)[Building a Better Honeypot Network - Josh Pyorre]
 
 # Services
 * https://virustotal.com IOC database and more
