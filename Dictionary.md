@@ -1,0 +1,1 @@
+**nom de guerre**: literally, “war name.” an assumed name under which someone engages in combat
