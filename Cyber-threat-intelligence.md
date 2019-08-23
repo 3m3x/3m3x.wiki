@@ -17,7 +17,7 @@ Open Standards For Threat Information Sharing
 * https://github.com/dtag-dev-sec/tpotce all-in-one honey net manager w/ dashboards
 * https://github.com/sjhilt/GasPot GasPot is a honeypot that has been designed to simulate a Veeder Root Gaurdian AST (these Tank Gauges are common in the oil and gas industry for Gas Station tanks to help with Inventory of fuels)
 ## Learn
-* (https://www.youtube.com/watch?v=g1WXml_6NOE)[Building a Better Honeypot Network - Josh Pyorre]
+* [Building a Better Honeypot Network - Josh Pyorre](https://www.youtube.com/watch?v=g1WXml_6NOE)
 
 # Services
 * https://virustotal.com IOC database and more
