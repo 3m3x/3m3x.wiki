@@ -9,6 +9,8 @@ Open Standards For Threat Information Sharing
 * https://stoq-framework.readthedocs.io/en/latest/ intelligence data gathering and processing framework
 * https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis 
 * https://elasticintel.readthedocs.io/en/latest/README/ cloud-first intel processing platform (ELK-based)
+* https://osintframework.com/
+
 # Services
 * https://virustotal.com IOC database and more
 * Maxmind/GeoIP
@@ -17,3 +19,15 @@ Open Standards For Threat Information Sharing
 * WHOIS history
 * https://www.alienvault.com/open-threat-exchange
 * https://snyk.io/product/vulnerability-database/
+* https://www.farsightsecurity.com/solutions/dnsdb/
+* https://dnsdumpster.com/
+* VirusTotal e.g. https://www.virustotal.com/gui/domain/edrolo.com.au/
+* https://findsubdomains.com/
+* https://hackertarget.com/find-dns-host-records/
+* Services like [MXToolbox](https://mxtoolbox.com/) can look up the SPF record of an organisation
+* Get a [view of all of your organization's assets](https://censys.io/) so you can proactively prevent targeted attacks and investigate suspicious activity
+* https://crt.sh/ TLS certificate search
+
+# Researchers
+* https://www.bellingcat.com/
+* https://inteltechniques.com/buscador/ Investigative Operating System
