@@ -10,6 +10,7 @@ Open Standards For Threat Information Sharing
 * https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis 
 * https://elasticintel.readthedocs.io/en/latest/README/ cloud-first intel processing platform (ELK-based)
 * https://osintframework.com/
+* https://github.com/threatstream/mhn
 
 # Services
 * https://virustotal.com IOC database and more
