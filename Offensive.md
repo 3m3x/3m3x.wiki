@@ -3,5 +3,11 @@ https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used 
 
 https://getgophish.com/ - Gophish is a powerful, open-source phishing framework that makes it easy to test your organization's exposure to phishing.
 
+https://github.com/PowerShellMafia/PowerSploit - A PowerShell Post-Exploitation Framework
+
+https://github.com/BloodHoundAD/BloodHound - BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment
+
+https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help find security-related misconfigurations in Active Directory Group Policy
+
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
