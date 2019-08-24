@@ -16,6 +16,7 @@ Open Standards For Threat Information Sharing
 * https://www.cowrie.org/ Cowrie SSH/Telnet Honeypot
 * https://github.com/foospidy/HoneyPy powers [HoneyDB](https://riskdiscovery.com/honeydb/)
 * https://github.com/dtag-dev-sec/tpotce all-in-one honey net manager w/ dashboards
+  * lots of Dockerised honeypot daemons that would otherwise be a pain in the ass to bootstrap
 * https://github.com/sjhilt/GasPot GasPot is a honeypot that has been designed to simulate a Veeder Root Gaurdian AST (these Tank Gauges are common in the oil and gas industry for Gas Station tanks to help with Inventory of fuels)
 ## Learn
 * [Building a Better Honeypot Network - Josh Pyorre](https://www.youtube.com/watch?v=g1WXml_6NOE)
