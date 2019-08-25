@@ -9,9 +9,10 @@ Open Standards For Threat Information Sharing
 * https://elasticintel.readthedocs.io/en/latest/README/ cloud-first intel processing platform (ELK-based)
 * https://osintframework.com/
 
-## Network visualisation
+## Data anlysis & network visualisation
 * https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis
 * https://neo4j.com/bloom/
+* https://lampyre.io
 
 # Honeypots
 ## Tools
