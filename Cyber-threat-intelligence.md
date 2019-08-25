@@ -37,6 +37,7 @@ Open Standards For Threat Information Sharing
 * Services like [MXToolbox](https://mxtoolbox.com/) can look up the SPF record of an organisation
 * Get a [view of all of your organization's assets](https://censys.io/) so you can proactively prevent targeted attacks and investigate suspicious activity
 * https://crt.sh/ TLS certificate search
+* https://emailrep.io/ `curl emailrep.io/john.smith@gmail.com`
 
 # Researchers
 * https://www.bellingcat.com/
