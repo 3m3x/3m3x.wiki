@@ -6,9 +6,12 @@ Open Standards For Threat Information Sharing
 * https://www.google.com/alerts
 * https://github.com/elceef/dnstwist Domain name permutation engine for detecting typo squatting, phishing and corporate espionage]]
 * https://stoq-framework.readthedocs.io/en/latest/ intelligence data gathering and processing framework
-* https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis 
 * https://elasticintel.readthedocs.io/en/latest/README/ cloud-first intel processing platform (ELK-based)
 * https://osintframework.com/
+
+## Network visualisation
+* https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis
+* https://neo4j.com/bloom/
 
 # Honeypots
 ## Tools
