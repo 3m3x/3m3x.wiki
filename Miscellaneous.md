@@ -4,5 +4,6 @@
 * https://www.passwordstore.org/
 * https://github.com/StefanScherer/windows-docker-machine Use Vagrant to spin up Windows VM to run containers inside of
 
-# Privacy Services
+# Services
 * https://www.guerrillamail.com/ anonymous email
+* https://zeit.co/ now.sh - cheap, serverless, dead simple deployments
