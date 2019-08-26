@@ -1,6 +1,8 @@
 https://github.com/EdOverflow/can-i-take-over-xyz subdomain takeover
 
 # Tools
+https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
+
 https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used for phishing login credentials along with session cookies
 
 https://getgophish.com/ - Gophish is a powerful, open-source phishing framework that makes it easy to test your organization's exposure to phishing.
