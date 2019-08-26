@@ -11,3 +11,7 @@ https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help fin
 
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
+
+# Learn
+* [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
+* [Serverless toolkit for pentesters](https://blog.ropnop.com/serverless-toolkit-for-pentesters/)
