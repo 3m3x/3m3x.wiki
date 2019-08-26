@@ -1,8 +1,10 @@
 # General
 ## Tools
 * https://github.com/chrismaddalena/SharpCloud Simple C# for checking for the existence of credential files related to AWS, Microsoft Azure, and GCP
+
 ## Learn
 * https://posts.specterops.io/head-in-the-clouds-bd038bb69e48
+* http://flaws.cloud/
 
 # Amazon Web Services
 * https://ip-ranges.amazonaws.com/ip-ranges.json
