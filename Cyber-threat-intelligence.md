@@ -44,6 +44,7 @@ Open Standards For Threat Information Sharing
 * Get a [view of all of your organization's assets](https://censys.io/) so you can proactively prevent targeted attacks and investigate suspicious activity
 * https://crt.sh/ TLS certificate search
 * https://emailrep.io/ `curl emailrep.io/john.smith@gmail.com`
+* http://ifconfig.co/ programatically get IP address info and more
 
 # Researchers
 * https://www.bellingcat.com/
