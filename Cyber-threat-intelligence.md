@@ -13,6 +13,8 @@ Open Standards For Threat Information Sharing
 * https://www.paterva.com/buy/maltego-clients/maltego-ce.php intel analysis
 * https://neo4j.com/bloom/
 * https://lampyre.io
+* Jupyter
+* [Microsoft Threat Intelligence Security Tools](https://github.com/microsoft/msticpy)
 
 # Honeypots
 ## Tools
