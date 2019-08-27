@@ -22,8 +22,12 @@ The Shadow Brokers:
 * [COMSEC - beyond encryption](https://grugq.github.io/presentations/COMSEC%20beyond%20encryption.pdf)
 * [Allen Dulles' 73 rules of spycraft](https://cyberwar.nl/d/fromPhiBetaIota/2010-01-02%20Dulles%20on%20Tradecraft%20via%20Srodes.pdf)
 
+# Blogs, etc
+* https://security.blogoverflow.com/
+
 # Conferences
 * [Chaos Communication Congress](https://www.ccc.de/en/home)
 
 # Frameworks
 * [ATT&CK Enterprise matrix](https://attack.mitre.org/matrices/enterprise/)
+* [CIA triad](https://developer.mozilla.org/en-US/docs/Web/Security/Information_Security_Basics/Confidentiality,_Integrity,_and_Availability)
