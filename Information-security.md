@@ -24,6 +24,7 @@ The Shadow Brokers:
 
 # Blogs, etc
 * https://security.blogoverflow.com/
+* https://security.stackexchange.com/
 
 # Conferences
 * [Chaos Communication Congress](https://www.ccc.de/en/home)
