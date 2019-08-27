@@ -7,6 +7,7 @@ loosely paraphrased from [Bruce Schneier](https://www.schneier.com/)
 loosely paraphrased from pretty well-known military and spy tradecraft rhetroic
 
 > an afternoon in the library can save 6 months in the lab
+
 -- n/a
 
 > The ultimate goal of stratagem is to make the enemy quite certain, very decisive and wrong
