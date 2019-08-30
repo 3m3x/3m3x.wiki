@@ -17,6 +17,20 @@ https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help fin
 https://xsshunter.com/ - add context to your XSS payloads
 
 # Learn
+* https://medium.com/bugbountywriteup
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
 * [Serverless toolkit for pentesters](https://blog.ropnop.com/serverless-toolkit-for-pentesters/)
 * [Serverless Red Team Infrastructure: Part 1, Web Bugs](https://www.mdsec.co.uk/2018/09/serverless-red-team-infrastructure-part-1-web-bugs/)
+
+## SQLi 
+* https://www.owasp.org/index.php/Testing_for_SQL_Injection_(OTG-INPVAL-005)
+* http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet
+* http://pentestmonkey.net/cheat-sheet/sql-injection/mysql-sql-injection-cheat-sheet
+
+## XSS
+* https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
+* [XSS vectors cheat sheet](https://gist.github.com/kurobeats/9a613c9ab68914312cbb415134795b45)
+
+## CTF, pentest challenges, how-to-hack, etc
+* https://www.hackthebox.eu/home
+* https://ctf.hacker101.com/
