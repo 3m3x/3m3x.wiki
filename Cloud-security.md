@@ -1,6 +1,7 @@
 # General
 ## Tools
 * https://github.com/chrismaddalena/SharpCloud Simple C# for checking for the existence of credential files related to AWS, Microsoft Azure, and GCP
+* https://github.com/cyberark CyberArk, the undisputed leader in Privileged Account Security, secures secrets used by machines and users to protect traditional and cloud-native apps.
 
 ## Learn
 * https://posts.specterops.io/head-in-the-clouds-bd038bb69e48
