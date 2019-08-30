@@ -3,6 +3,7 @@
 # Docker
 * https://www.antoniojgutierrez.com/2018/08/11/docker_login_password_store.html
 * https://github.com/docker/docker-credential-helpers
+  * [configuring pass docker-credential-helper](https://github.com/docker/docker-credential-helpers/issues/102#issuecomment-388974092)
 * https://www.passwordstore.org/
 * https://github.com/StefanScherer/windows-docker-machine Use Vagrant to spin up Windows VM to run containers inside of
 
