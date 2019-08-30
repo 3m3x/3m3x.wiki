@@ -13,6 +13,8 @@ https://github.com/BloodHoundAD/BloodHound - BloodHound uses graph theory to rev
 
 https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help find security-related misconfigurations in Active Directory Group Policy
 
+https://github.com/andresriancho/django-moth A Django vulnerable Web application for testing the w3af framework
+
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
 
