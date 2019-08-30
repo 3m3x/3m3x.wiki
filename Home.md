@@ -1,1 +1,1 @@
-Welcome to the 3m3x wiki!
+https://help.github.com/en/articles/basic-writing-and-formatting-syntax
