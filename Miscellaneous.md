@@ -1,4 +1,4 @@
-* [Network-wide Ad Blocking](https://pi-hole.net/)
+* [pi-hole](https://pi-hole.net/) Network-wide Ad Blocking
 
 # Docker
 * https://www.antoniojgutierrez.com/2018/08/11/docker_login_password_store.html
