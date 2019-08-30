@@ -19,7 +19,8 @@ https://github.com/andresriancho/django-moth A Django vulnerable Web application
 https://xsshunter.com/ - add context to your XSS payloads
 
 # Learn
-* https://medium.com/bugbountywriteup
+
+## Pentesting
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
 * [Serverless toolkit for pentesters](https://blog.ropnop.com/serverless-toolkit-for-pentesters/)
 * [Serverless Red Team Infrastructure: Part 1, Web Bugs](https://www.mdsec.co.uk/2018/09/serverless-red-team-infrastructure-part-1-web-bugs/)
@@ -34,5 +35,17 @@ https://xsshunter.com/ - add context to your XSS payloads
 * [XSS vectors cheat sheet](https://gist.github.com/kurobeats/9a613c9ab68914312cbb415134795b45)
 
 ## CTF, pentest challenges, how-to-hack, etc
+Mostly taken from this great Security stackexchage [reply](https://security.stackexchange.com/questions/147337/are-there-free-online-penetration-testing-labs-that-i-can-safely-hack-with-my-co/147339):
+
 * https://www.hackthebox.eu/home
 * https://ctf.hacker101.com/
+* https://www.root-me.org is pretty awesome - it's got both web challenges as well as hosted VMs that you can deploy and attack.
+* http://www.gh0st.net/ - GhostSec's pentest labs - Only VMs all hosted online.
+* http://overthewire.org/wargames/
+* https://www.enigmagroup.org/
+* https://www.hacking-lab.com/index.html
+* https://ctf365.com/
+* https://www.hackthissite.org/
+
+# Reading
+* https://medium.com/bugbountywriteup
