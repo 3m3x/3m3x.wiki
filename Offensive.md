@@ -15,11 +15,15 @@ https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help fin
 
 https://github.com/andresriancho/django-moth A Django vulnerable Web application for testing the w3af framework
 
+## XSS
+https://github.com/s0md3v/XSStrike
+
+https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework#owasp-xenotix-xss-exploit-framework
+
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
 
 # Learn
-
 ## Pentesting
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
 * [Serverless toolkit for pentesters](https://blog.ropnop.com/serverless-toolkit-for-pentesters/)
@@ -33,6 +37,8 @@ https://xsshunter.com/ - add context to your XSS payloads
 ## XSS
 * https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
 * [XSS vectors cheat sheet](https://gist.github.com/kurobeats/9a613c9ab68914312cbb415134795b45)
+* https://github.com/webpwnized/mutillidae OWASP Mutillidae II is a free, open source, deliberately vulnerable web-application providing a target for web-security enthusiast.
+* [Discover XSS Security Flaws by Fuzzing with Burp Suite, Wfuzz & XSStrike](https://null-byte.wonderhowto.com/how-to/discover-xss-security-flaws-by-fuzzing-with-burp-suite-wfuzz-xsstrike-0189971/)
 
 ## CTF, pentest challenges, how-to-hack, etc
 Mostly taken from this great Security stackexchage [reply](https://security.stackexchange.com/questions/147337/are-there-free-online-penetration-testing-labs-that-i-can-safely-hack-with-my-co/147339):
