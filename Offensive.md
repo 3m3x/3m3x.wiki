@@ -29,6 +29,7 @@ https://xsshunter.com/ - add context to your XSS payloads
 # Learn
 ## Pentesting
 * https://www.shellhacks.com/Anonymous-Port-Scanning-Nmap-Tor-ProxyChains/
+* https://funoverip.net/2010/11/socks-proxy-servers-scanning-with-nmap/
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
 * [Serverless toolkit for pentesters](https://blog.ropnop.com/serverless-toolkit-for-pentesters/)
 * [Serverless Red Team Infrastructure: Part 1, Web Bugs](https://www.mdsec.co.uk/2018/09/serverless-red-team-infrastructure-part-1-web-bugs/)
