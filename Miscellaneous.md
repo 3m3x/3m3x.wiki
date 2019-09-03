@@ -12,3 +12,7 @@
 * https://www.guerrillamail.com/ anonymous email
 * https://zeit.co/ now.sh - cheap, serverless, dead simple deployments
 * https://mockaroo.com/ Mockaroo lets you generate up to 1,000 rows of realistic test data in CSV, JSON, SQL, and Excel formats.
+
+# Quotes
+> "Knowing is not enough; we must apply. Willing is not enough; we must do."
+- Johann Wolfgang von Goethe
