@@ -20,6 +20,9 @@ https://github.com/s0md3v/XSStrike
 
 https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework#owasp-xenotix-xss-exploit-framework
 
+## SSRF
+https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery
+
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
 
