@@ -10,3 +10,4 @@
 * https://github.com/uber/focuson A tool to surface security issues in python code
 * https://github.com/Yelp/detect-secrets
 * https://github.com/python-security/pyt A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications
+* https://github.com/mre/awesome-static-analysis **Static analysis tools for all programming languages**
