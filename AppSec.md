@@ -1,3 +1,6 @@
+# Learn
+* [PyT slides](https://docs.google.com/presentation/d/1JfAykAxR0DcJwwGfHmhrz1RhhKqYsnt5x_GY8CbTp7s) how PyT works (control-flow analysis, data-flow analysis, etc). automating what you'd do manually as a whitebox appsec tester
+
 # Libraries
 * [SSRF Protection Library for PHP - http://safecurl.fin1te.net](https://github.com/wkcaj/safecurl)
 * [An SSRF-preventing wrapper around Python's requests library](https://github.com/JordanMilne/Advocate)
