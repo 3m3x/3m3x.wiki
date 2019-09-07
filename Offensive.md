@@ -29,7 +29,9 @@ https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20
 https://xsshunter.com/ - add context to your XSS payloads
 
 # Learn
+
 ## Pentesting
+* https://github.com/lotusirous/vulnwebcollection **Practice your skillz on these vuln b0xen!**
 * https://www.shellhacks.com/Anonymous-Port-Scanning-Nmap-Tor-ProxyChains/
 * https://funoverip.net/2010/11/socks-proxy-servers-scanning-with-nmap/
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
