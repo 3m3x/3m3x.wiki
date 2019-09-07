@@ -1,6 +1,8 @@
 https://github.com/EdOverflow/can-i-take-over-xyz subdomain takeover
 
 # Tools
+https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
+
 https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
 
 https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used for phishing login credentials along with session cookies
