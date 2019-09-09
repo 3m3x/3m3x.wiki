@@ -32,6 +32,10 @@ https://xsshunter.com/ - add context to your XSS payloads
 
 ## Pentesting
 * https://github.com/lotusirous/vulnwebcollection **Practice your skillz on these vuln b0xen!**
+* https://github.com/adamdoupe/WackoPicko
+  * WackoPicko is a vulnerable web application used to test web application vulnerability scanners
+  * It was first used for the paper "Why Johnny Can't Pentest: An Analysis of Black-box Web Vulnerability Scanners"
+
 * https://www.shellhacks.com/Anonymous-Port-Scanning-Nmap-Tor-ProxyChains/
 * https://funoverip.net/2010/11/socks-proxy-servers-scanning-with-nmap/
 * [Docker for pentesters](https://blog.ropnop.com/docker-for-pentesters/)
