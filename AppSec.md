@@ -16,3 +16,7 @@
 * https://github.com/Yelp/detect-secrets
 * https://github.com/python-security/pyt A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications
 * https://github.com/mre/awesome-static-analysis **Static analysis tools for all programming languages**
+
+# Encryption
+* https://pythonhosted.org/itsdangerous/
+  * Internally itsdangerous uses HMAC and SHA1 for signing by default and bases the implementation on the Django signing module. It also however supports JSON Web Signatures (JWS).
