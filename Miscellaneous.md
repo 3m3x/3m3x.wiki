@@ -1,6 +1,7 @@
 * [pi-hole](https://pi-hole.net/) Network-wide Ad Blocking
 * https://github.com/zachary/awesome-ecommerce
 * https://www.navy.mil/ah_online/OPSEC/ contemporary OPSEC information in the Navy
+* https://github.com/jakejarvis/awesome-shodan-queries
 
 # Docker
 * https://www.antoniojgutierrez.com/2018/08/11/docker_login_password_store.html
