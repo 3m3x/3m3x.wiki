@@ -1,5 +1,7 @@
 https://github.com/EdOverflow/can-i-take-over-xyz subdomain takeover
 
+https://github.com/watersalesman/aura-botnet C2 server frameowrk w/ Django-based dashboard
+
 # Tools
 https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
 
