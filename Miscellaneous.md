@@ -2,6 +2,7 @@
 * https://github.com/zachary/awesome-ecommerce
 * https://www.navy.mil/ah_online/OPSEC/ contemporary OPSEC information in the Navy
 * https://github.com/jakejarvis/awesome-shodan-queries
+* [Suricata](https://suricata-ids.org/features/all-features/) Open Source IDS / IPS / NSM engine
 
 # Docker
 * https://www.antoniojgutierrez.com/2018/08/11/docker_login_password_store.html
