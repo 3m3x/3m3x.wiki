@@ -24,8 +24,14 @@ Open Standards For Threat Information Sharing
 * https://github.com/dtag-dev-sec/tpotce all-in-one honey net manager w/ dashboards
   * lots of Dockerised honeypot daemons that would otherwise be a pain in the ass to bootstrap
 * https://github.com/sjhilt/GasPot GasPot is a honeypot that has been designed to simulate a Veeder Root Gaurdian AST (these Tank Gauges are common in the oil and gas industry for Gas Station tanks to help with Inventory of fuels)
+### Honeytokens
+* https://github.com/0x4D31/honeyLambda  - a simple, serverless application designed to create and monitor fake HTTP endpoints (i.e. URL honeytokens) automatically, on top of AWS Lambda and Amazon API Gateway
+* https://github.com/0x4D31/honeyku - A Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens)
+
 ## Learn
 * [Building a Better Honeypot Network - Josh Pyorre](https://www.youtube.com/watch?v=g1WXml_6NOE)
+
+
 
 # Services
 * [Common Crawl](http://commoncrawl.org/) We build and maintain an open repository of web crawl data that can be accessed and analyzed by anyone.
