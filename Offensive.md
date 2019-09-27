@@ -32,6 +32,8 @@ https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20
 # Services
 https://xsshunter.com/ - add context to your XSS payloads
 
+http://www.spoofcard.com/ - spoof calls, txts, and alter your voice
+
 # Learn
 
 ## Pentesting
