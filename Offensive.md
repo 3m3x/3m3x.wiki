@@ -26,6 +26,8 @@ https://github.com/infosecn1nja/Red-Teaming-Toolkit <-- has the goods! and lots 
 ## USB
 https://github.com/ebursztein/malusb
 
+https://github.com/samyk/poisontap
+
 ## XSS
 https://github.com/s0md3v/XSStrike
 
