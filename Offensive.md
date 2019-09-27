@@ -23,6 +23,9 @@ https://github.com/andresriancho/django-moth A Django vulnerable Web application
 ## Red-team
 https://github.com/infosecn1nja/Red-Teaming-Toolkit <-- has the goods! and lots of em
 
+## USB
+https://github.com/ebursztein/malusb
+
 ## XSS
 https://github.com/s0md3v/XSStrike
 
