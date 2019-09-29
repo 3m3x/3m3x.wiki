@@ -43,6 +43,8 @@ http://www.spoofcard.com/ - spoof calls, txts, and alter your voice
 
 # Learn
 
+* [HTTP desync attacks - smuggling reborn](https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn)
+
 ## Pentesting
 * https://github.com/lotusirous/vulnwebcollection **Practice your skillz on these vuln b0xen!**
 * https://github.com/adamdoupe/WackoPicko
