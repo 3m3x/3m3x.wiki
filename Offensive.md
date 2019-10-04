@@ -83,3 +83,6 @@ Mostly taken from this great Security stackexchage [reply](https://security.stac
 
 # Reading
 * https://medium.com/bugbountywriteup
+
+# Windows
+https://github.com/NYAN-x-CAT/Lime-RAT - simple remote administration tool written in .NET
