@@ -1,4 +1,5 @@
 # Learn
+* Learning Go for security practitioners http://securitygobyexample.com/
 * [PyT slides](https://docs.google.com/presentation/d/1JfAykAxR0DcJwwGfHmhrz1RhhKqYsnt5x_GY8CbTp7s) how PyT works (control-flow analysis, data-flow analysis, etc). automating what you'd do manually as a whitebox appsec tester
 ## Security Development Lifecycle (SDL)
 * https://slack.engineering/moving-fast-and-securing-things-540e6c5ae58a
