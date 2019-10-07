@@ -62,4 +62,5 @@ Open Standards For Threat Information Sharing
 * [Threat Hunting with Jupyter Notebooks— Part 1: Your First Notebook](https://posts.specterops.io/threat-hunting-with-jupyter-notebooks-part-1-your-first-notebook-9a99a781fde7)
 
 # Analyses
-* https://github.com/blackorbird/APT_REPORT 
+* https://github.com/blackorbird/APT_REPORT
+* https://github.com/PSJoshi/Notes Lots of real good notes on teh cyberz
