@@ -4,6 +4,9 @@ https://github.com/watersalesman/aura-botnet C2 server frameowrk w/ Django-based
 
 https://github.com/Leviathan36/SKA simple wifi MITM attack script
 
+# Companies
+https://www.synack.com/red-team/
+
 # Tools
 https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
 
