@@ -26,7 +26,9 @@ The Shadow Brokers:
 * https://security.blogoverflow.com/
 * https://security.stackexchange.com/
 
-# Conferences
+# Conferences (that look like they don't suck)
+* [REcon](https://recon.cx/) REcon is a computer security conference with a focus on reverse engineering and advanced exploitation techniques.
+* [ZeroNights](https://zeronights.ru/en/) ZeroNights is an annual international conference on the practical aspects of cybersecurity. We say no to the smug of corporate conferences and amateur 'in-depth' analyses. Talks by the world’s top specialists, contests and prizes – that’s what you get at ZeroNights 2019.
 * [Chaos Communication Congress](https://www.ccc.de/en/home)
 
 # Frameworks
