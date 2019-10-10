@@ -1,0 +1,1 @@
+* [USENIX Enigma 2017 — Drawing the Foul: Operation of a DDoS Honeypot](https://www.youtube.com/watch?v=ifp8l2yx7JA) How Google helped stop the Mirai botnet DDoS against Bryan Krebs 
