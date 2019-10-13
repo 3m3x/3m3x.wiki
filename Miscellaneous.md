@@ -3,6 +3,8 @@
 * https://www.navy.mil/ah_online/OPSEC/ contemporary OPSEC information in the Navy
 * https://github.com/jakejarvis/awesome-shodan-queries
 * [Suricata](https://suricata-ids.org/features/all-features/) Open Source IDS / IPS / NSM engine
+* [Salmon](https://salmon-mail.readthedocs.io/en/latest/)
+  * Salmon is a pure Python mail server designed to create robust and complex mail applications in the style of modern web frameworks. Salmon is designed to sit behind a traditional mail server in the same way a web application sits behind Apache or Nginx. It has all the features of a web application stack (templates, routing, handlers, state machine) and plays well with other libraries, such as Django and SQLAlchemy.
 
 # Docker
 * https://www.antoniojgutierrez.com/2018/08/11/docker_login_password_store.html
