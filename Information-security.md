@@ -30,6 +30,8 @@ The Shadow Brokers:
 * [REcon](https://recon.cx/) REcon is a computer security conference with a focus on reverse engineering and advanced exploitation techniques.
 * [ZeroNights](https://zeronights.ru/en/) ZeroNights is an annual international conference on the practical aspects of cybersecurity. We say no to the smug of corporate conferences and amateur 'in-depth' analyses. Talks by the world’s top specialists, contests and prizes – that’s what you get at ZeroNights 2019.
 * [Chaos Communication Congress](https://www.ccc.de/en/home)
+* https://www.youtube.com/offensivecon
+* https://www.cansecwest.com/
 
 # Frameworks
 * [ATT&CK Enterprise matrix](https://attack.mitre.org/matrices/enterprise/)
