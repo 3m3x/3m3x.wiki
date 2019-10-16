@@ -1,3 +1,5 @@
+[OWASP Mobile Application Security Verification Standard](https://github.com/OWASP/owasp-masvs)
+
 # Learn
 * Learning Go for security practitioners
   * http://securitygobyexample.com/
