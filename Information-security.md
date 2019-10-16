@@ -33,6 +33,9 @@ The Shadow Brokers:
 * https://www.youtube.com/offensivecon
 * https://www.cansecwest.com/
 
+# Pentest reports
+* https://7asecurity.com/#publications
+
 # Frameworks
 * [ATT&CK Enterprise matrix](https://attack.mitre.org/matrices/enterprise/)
 * [CIA triad](https://developer.mozilla.org/en-US/docs/Web/Security/Information_Security_Basics/Confidentiality,_Integrity,_and_Availability)
