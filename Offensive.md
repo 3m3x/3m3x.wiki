@@ -6,6 +6,7 @@
 * https://www.synack.com/red-team/
 
 # Tools
+* https://github.com/Nhoya/gOSINT OSINT Swiss Army Knife (written in Go)
 * https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
 * https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
 * https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used for phishing login credentials along with session cookies
