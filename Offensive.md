@@ -1,52 +1,41 @@
-https://github.com/EdOverflow/can-i-take-over-xyz subdomain takeover
-
-https://github.com/watersalesman/aura-botnet C2 server frameowrk w/ Django-based dashboard
-
-https://github.com/Leviathan36/SKA simple wifi MITM attack script
+* https://github.com/EdOverflow/can-i-take-over-xyz subdomain takeover
+* https://github.com/watersalesman/aura-botnet C2 server frameowrk w/ Django-based dashboard
+* https://github.com/Leviathan36/SKA simple wifi MITM attack script
 
 # Companies
-https://www.synack.com/red-team/
+* https://www.synack.com/red-team/
 
 # Tools
-https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
-
-https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
-
-https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used for phishing login credentials along with session cookies
-
-https://getgophish.com/ - Gophish is a powerful, open-source phishing framework that makes it easy to test your organization's exposure to phishing.
-
-https://github.com/PowerShellMafia/PowerSploit - A PowerShell Post-Exploitation Framework
-
-https://github.com/BloodHoundAD/BloodHound - BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment
-
-https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help find security-related misconfigurations in Active Directory Group Policy
-
-https://github.com/andresriancho/django-moth A Django vulnerable Web application for testing the w3af framework
+* https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
+* https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
+* https://github.com/kgretzky/evilginx2 - man-in-the-middle attack framework used for phishing login credentials along with session cookies
+* https://getgophish.com/ - Gophish is a powerful, open-source phishing framework that makes it easy to test your organization's exposure to phishing.
+* https://github.com/PowerShellMafia/PowerSploit - A PowerShell Post-Exploitation Framework
+* https://github.com/BloodHoundAD/BloodHound - BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment
+* https://github.com/l0ss/Grouper2 - Grouper2 is a tool for pentesters to help find security-related misconfigurations in Active Directory Group Policy
+* https://github.com/andresriancho/django-moth A Django vulnerable Web application for testing the w3af framework
 
 ## Physical
-https://shop.hak5.org/
+* https://shop.hak5.org/
 
-## Red-team
-https://github.com/infosecn1nja/Red-Teaming-Toolkit <-- has the goods! and lots of em
+## Red-teaming
+* https://github.com/Gallopsled/pwntools
+* https://github.com/infosecn1nja/Red-Teaming-Toolkit <-- has the goods! and lots of em
 
 ## USB
-https://github.com/ebursztein/malusb
-
-https://github.com/samyk/poisontap
+* https://github.com/ebursztein/malusb
+* https://github.com/samyk/poisontap
 
 ## XSS
-https://github.com/s0md3v/XSStrike
-
-https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework#owasp-xenotix-xss-exploit-framework
+* https://github.com/s0md3v/XSStrike
+* https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework#owasp-xenotix-xss-exploit-framework
 
 ## SSRF
 https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery
 
 # Services
-https://xsshunter.com/ - add context to your XSS payloads
-
-http://www.spoofcard.com/ - spoof calls, txts, and alter your voice
+* https://xsshunter.com/ - add context to your XSS payloads
+* http://www.spoofcard.com/ - spoof calls, txts, and alter your voice
 
 # Learn
 
@@ -92,4 +81,4 @@ Mostly taken from this great Security stackexchage [reply](https://security.stac
 * https://medium.com/bugbountywriteup
 
 # Windows
-https://github.com/NYAN-x-CAT/Lime-RAT - simple remote administration tool written in .NET
+* https://github.com/NYAN-x-CAT/Lime-RAT - simple remote administration tool written in .NET
