@@ -1,3 +1,4 @@
+* [DNS Checker](https://dnschecker.org/#A/sempresecurity.com) Check global propagation of DNS records
 * [pi-hole](https://pi-hole.net/) Network-wide Ad Blocking
 * https://github.com/zachary/awesome-ecommerce
 * https://www.navy.mil/ah_online/OPSEC/ contemporary OPSEC information in the Navy
