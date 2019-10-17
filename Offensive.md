@@ -41,7 +41,7 @@ https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20
 * http://www.proxylists.net/
 
 # Learn
-
+* [WPA cracking with hashcat](https://hashcat.net/wiki/doku.php?id=cracking_wpawpa2)
 * [HTTP desync attacks - smuggling reborn](https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn)
 
 ## Pentesting
