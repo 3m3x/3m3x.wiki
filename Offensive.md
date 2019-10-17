@@ -5,7 +5,8 @@
 # Companies
 * https://www.synack.com/red-team/
 
-# Tools
+# Software
+* https://github.com/constverum/ProxyBroker Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS
 * https://github.com/Nhoya/gOSINT OSINT Swiss Army Knife (written in Go)
 * https://www.offensive-security.com/metasploit-unleashed/karmetasploit-action/ Fake wifi access point
 * https://github.com/chrismaddalena/ODIN - Automated network asset, email, and social media profile discovery and cataloguing
