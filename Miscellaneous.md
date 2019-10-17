@@ -1,3 +1,4 @@
+* [How to scan whole Internet 3.7 billion IP addresses in few minutes?](https://www.iicybersecurity.com/internet-port-scanner.html)
 * [DNS Checker](https://dnschecker.org/#A/sempresecurity.com) Check global propagation of DNS records
 * [pi-hole](https://pi-hole.net/) Network-wide Ad Blocking
 * https://github.com/zachary/awesome-ecommerce
