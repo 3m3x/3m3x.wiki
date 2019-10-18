@@ -4,6 +4,8 @@
 # Tools
 * https://www.frida.re/docs/home/
   * https://dmaasland.github.io/posts/mcafee.html
+* https://github.com/ReFirmLabs/binwalk
+* https://github.com/radareorg/radare2
 
 # YouTube chans
 * [Live Overflow](https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w)
