@@ -36,6 +36,5 @@ The Shadow Brokers:
 # Pentest reports
 * https://7asecurity.com/#publications
 
-# Frameworks
-* [ATT&CK Enterprise matrix](https://attack.mitre.org/matrices/enterprise/)
-* [CIA triad](https://developer.mozilla.org/en-US/docs/Web/Security/Information_Security_Basics/Confidentiality,_Integrity,_and_Availability)
+# Media
+* [Chaos Computer Club - YouTube](https://www.youtube.com/channel/UC2TXq_t06Hjdr2g_KdKpHQg) recordings of CCC talks (VERY high qual content)
