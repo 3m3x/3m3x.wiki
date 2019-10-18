@@ -1,0 +1,2 @@
+* https://www.replicant.us/ Replicant is a fully free Android distribution running on several devices, a free software mobile operating system putting the emphasis on freedom and privacy/security
+* https://lineage.microg.org/ The full Android experience without Google Apps
