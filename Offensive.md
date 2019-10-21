@@ -39,6 +39,7 @@ https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20
 * https://xsshunter.com/ - add context to your XSS payloads
 * http://www.spoofcard.com/ - spoof calls, txts, and alter your voice
 * http://www.proxylists.net/
+* https://crackstation.net/ - they also have a massive set of leaked password dumps
 
 # Learn
 * [WPA cracking with hashcat](https://hashcat.net/wiki/doku.php?id=cracking_wpawpa2)
