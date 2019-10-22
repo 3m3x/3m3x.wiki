@@ -1,3 +1,4 @@
+* [HTTP/2 CLI tools](https://blog.cloudflare.com/tools-for-debugging-testing-and-using-http-2/) by Cloudflare
 * [How to scan whole Internet 3.7 billion IP addresses in few minutes?](https://www.iicybersecurity.com/internet-port-scanner.html)
 * [DNS Checker](https://dnschecker.org/#A/sempresecurity.com) Check global propagation of DNS records
 * [pi-hole](https://pi-hole.net/) Network-wide Ad Blocking
