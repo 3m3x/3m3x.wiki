@@ -8,6 +8,8 @@
 ## Security Development Lifecycle (SDL)
 * https://slack.engineering/moving-fast-and-securing-things-540e6c5ae58a
 * [DevSecOps: What, Why and How](https://i.blackhat.com/asia-19/Thu-March-28/bh-asia-Shrivastava-DevSecOps.pdf) BH Asia 2019
+## Pushing Left
+* An example of _really_ pushing left by refactoring a shitty cumbersome workflow and creating a smoother pentest UX https://segment.com/blog/hacking-with-a-heads-up-display/
 
 # Libraries
 * [SSRF Protection Library for PHP - http://safecurl.fin1te.net](https://github.com/wkcaj/safecurl)
