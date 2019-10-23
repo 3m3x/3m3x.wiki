@@ -23,6 +23,7 @@
 ## Red-teaming
 * https://github.com/Gallopsled/pwntools
 * https://github.com/infosecn1nja/Red-Teaming-Toolkit <-- has the goods! and lots of em
+* https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki The complete low-down, start-to-finish, on a red team campaign. If you're starting out then START HERE!
 
 ## USB
 * https://github.com/ebursztein/malusb
